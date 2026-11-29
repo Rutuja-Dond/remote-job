@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-11-28",
-    "dateline": "Daily update · Saturday, 28 November 2026",
-    "signal": "0 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-11-29",
+    "dateline": "Daily update · Sunday, 29 November 2026",
+    "signal": "5 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,113 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "askable",
-      "pri": 2,
-      "added": "2026-11-07",
-      "reg": [
-        "Global"
-      ],
-      "title": "Software Engineer, AI Coding Tasks",
-      "co": "Askable",
-      "loc": "Worldwide",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remotive.com/remote-jobs/software-development/software-engineer-ai-coding-tasks-2091158"
-    },
-    {
-      "id": "silver-dev",
-      "pri": 2,
-      "added": "2026-11-07",
-      "reg": [
-        "Global"
-      ],
-      "title": "Feltsense AI Engineer",
-      "co": "Silver.dev",
-      "loc": "Worldwide",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remoteOK.com/remote-jobs/remote-feltsense-ai-engineer-silver-dev-1137691"
-    },
-    {
-      "id": "cambridge-information-group",
-      "pri": 2,
-      "added": "2026-11-07",
-      "reg": [
-        "Global"
-      ],
-      "title": "Front End Developer",
-      "co": "Cambridge Information Group",
-      "loc": "Worldwide",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remoteOK.com/remote-jobs/remote-front-end-developer-cambridge-information-group-1137597"
-    },
-    {
-      "id": "cambridge-information-group-inc",
-      "pri": 2,
-      "added": "2026-11-07",
-      "reg": [
-        "Global"
-      ],
-      "title": "Front-End Developer",
-      "co": "Cambridge Information Group Inc",
-      "loc": "Anywhere in the World",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer"
-    },
-    {
-      "id": "buildq",
-      "pri": 2,
-      "added": "2026-11-07",
-      "reg": [
-        "Global"
-      ],
-      "title": "Founding Engineer",
-      "co": "BuildQ",
-      "loc": "REMOTE (PT to ET overlap preferred) $130K - $150K + equity",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50396245",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "3ive",
-      "pri": 2,
-      "added": "2026-11-07",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior/Staff Software Engineer",
-      "co": "3ive",
-      "loc": "REMOTE (Europe) Full-time",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50398466",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "medify",
-      "pri": 3,
-      "added": "2026-11-07",
-      "reg": [
-        "Global"
-      ],
-      "title": "Engineering Manager",
-      "co": "Medify",
-      "loc": "Anywhere in the World",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://weworkremotely.com/remote-jobs/medify-engineering-manager"
-    },
     {
       "id": "true-talent-solutions-partners",
       "pri": 2,
@@ -1573,6 +1466,85 @@
       "overlap": "",
       "why": "React or full-stack role with AI features in the product.",
       "url": "https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "truelogic-software",
+      "pri": 1,
+      "added": "2026-11-29",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote",
+      "co": "Truelogic Software",
+      "loc": "Latin America",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "cambridge-information-group-inc",
+      "pri": 2,
+      "added": "2026-11-29",
+      "reg": [
+        "Global"
+      ],
+      "title": "Front-End Developer",
+      "co": "Cambridge Information Group Inc",
+      "loc": "Anywhere in the World",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer"
+    },
+    {
+      "id": "playlab",
+      "pri": 2,
+      "added": "2026-11-29",
+      "reg": [
+        "USA"
+      ],
+      "title": "Head of Machine Learning",
+      "co": "Playlab",
+      "loc": "USA Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/playlab-head-of-machine-learning",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "buildq",
+      "pri": 2,
+      "added": "2026-11-29",
+      "reg": [
+        "Global"
+      ],
+      "title": "Founding Engineer",
+      "co": "BuildQ",
+      "loc": "REMOTE (PT to ET overlap preferred) $130K - $150K + equity",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50396245",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "3ive",
+      "pri": 2,
+      "added": "2026-11-29",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior/Staff Software Engineer",
+      "co": "3ive",
+      "loc": "REMOTE (Europe) Full-time",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50398466",
       "note": "Check eligibility from India"
     }
   ]
