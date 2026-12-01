@@ -2,7 +2,7 @@
   "meta": {
     "date": "2026-12-01",
     "dateline": "Daily update · Wednesday, 2 December 2026",
-    "signal": "6 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "signal": "2 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -1623,6 +1623,38 @@
       "overlap": "",
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://news.ycombinator.com/item?id=50718246",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "veeva-systems",
+      "pri": 2,
+      "added": "2026-12-01",
+      "reg": [
+        "USA"
+      ],
+      "title": "Software Engineer in Test",
+      "co": "Veeva Systems",
+      "loc": "US Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "warner-music-group",
+      "pri": 2,
+      "added": "2026-12-01",
+      "reg": [
+        "Canada"
+      ],
+      "title": "Senior Software Engineer, Financial Operations Engineering",
+      "co": "Warner Music Group",
+      "loc": "Canada Only",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/warner-music-group-senior-software-engineer-financial-operations-engineering",
       "note": "Check eligibility from India"
     }
   ]
