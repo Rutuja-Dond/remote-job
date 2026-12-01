@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-11-30",
-    "dateline": "Daily update · Monday, 30 November 2026",
-    "signal": "0 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-01",
+    "dateline": "Daily update · Wednesday, 2 December 2026",
+    "signal": "6 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,37 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "true-talent-solutions-partners",
-      "pri": 2,
-      "added": "2026-11-09",
-      "reg": [
-        "USA"
-      ],
-      "title": "Director of Engineering",
-      "co": "True Talent Solutions Partners",
-      "loc": "USA Only",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/true-talent-solutions-partners-director-of-engineering",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "alloy",
-      "pri": 2,
-      "added": "2026-11-09",
-      "reg": [
-        "Global"
-      ],
-      "title": "Founding Forward Deployed Engineer",
-      "co": "Alloy",
-      "loc": "Anywhere in the World",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/alloy-founding-forward-deployed-engineer"
-    },
     {
       "id": "rainfocus",
       "pri": 3,
@@ -1561,6 +1530,100 @@
       "overlap": "",
       "why": "React or full-stack role with AI features in the product.",
       "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer"
+    },
+    {
+      "id": "tines",
+      "pri": 2,
+      "added": "2026-12-01",
+      "reg": [
+        "Global"
+      ],
+      "title": "Engineering Manager - Government Cloud",
+      "co": "Tines",
+      "loc": "Anywhere in the World",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/tines-engineering-manager-government-cloud"
+    },
+    {
+      "id": "brokurz",
+      "pri": 2,
+      "added": "2026-12-01",
+      "reg": [
+        "USA"
+      ],
+      "title": "Founding Engineer",
+      "co": "Brokurz",
+      "loc": "Port Orange, FL Florida preferred, open to US remote",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50717528",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "interviewsparrow",
+      "pri": 2,
+      "added": "2026-12-01",
+      "reg": [
+        "Global",
+        "India"
+      ],
+      "title": "Staff Software Engineer (MERN + LangChain)",
+      "co": "InterviewSparrow",
+      "loc": "REMOTE (India) Full-time",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50719210"
+    },
+    {
+      "id": "mercury",
+      "pri": 3,
+      "added": "2026-12-01",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Data Scientist - Growth",
+      "co": "Mercury",
+      "loc": "Anywhere in the World",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-growth"
+    },
+    {
+      "id": "bit-complete",
+      "pri": 3,
+      "added": "2026-12-01",
+      "reg": [
+        "Canada"
+      ],
+      "title": "Engineering Manager, Senior Backend, Senior Full Stack, Senior Frontend, Intermediate Frontend",
+      "co": "Bit Complete",
+      "loc": "REMOTE (Canada) and REMOTE (Brazil) Full-time",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://news.ycombinator.com/item?id=50717033",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "the-smyth-group",
+      "pri": 3,
+      "added": "2026-12-01",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Fullstack Software Engineer (React / Node.js)",
+      "co": "The Smyth Group",
+      "loc": "REMOTE (US only) Full-time W-2",
+      "years": "8+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://news.ycombinator.com/item?id=50718246",
+      "note": "Check eligibility from India"
     }
   ]
 }
