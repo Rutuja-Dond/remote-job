@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-01",
-    "dateline": "Daily update · Wednesday, 2 December 2026",
-    "signal": "2 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-03",
+    "dateline": "Daily update · Thursday, 3 December 2026",
+    "signal": "9 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,69 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "rainfocus",
-      "pri": 3,
-      "added": "2026-11-10",
-      "reg": [
-        "Global"
-      ],
-      "title": "UI Developer",
-      "co": "RainFocus",
-      "loc": "Any State",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://remoteOK.com/remote-jobs/remote-ui-developer-rainfocus-1137704",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "collabify",
-      "pri": 3,
-      "added": "2026-11-10",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Full-Stack Engineer (backend-heavy)",
-      "co": "Collabify",
-      "loc": "REMOTE (worldwide) Contract, 4–5 months",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://news.ycombinator.com/item?id=50428062"
-    },
-    {
-      "id": "gt",
-      "pri": 2,
-      "added": "2026-11-11",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Agentic AI Engineer NDA",
-      "co": "GT",
-      "loc": "Warsaw",
-      "years": "6+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-agentic-ai-engineer-nda-gt-1137710",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "raids-ai",
-      "pri": 2,
-      "added": "2026-11-11",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Technical Project Manager (Full Stack)",
-      "co": "RAIDS AI",
-      "loc": "REMOTE Python, Django, FastAPI, React, TypeScript RAIDS AI is a Cyprus-based AI runtime mo",
-      "years": "7+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50451710",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "foji",
       "pri": 1,
@@ -1655,6 +1592,149 @@
       "overlap": "",
       "why": "React or full-stack role with AI features in the product.",
       "url": "https://weworkremotely.com/remote-jobs/warner-music-group-senior-software-engineer-financial-operations-engineering",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "bounteous",
+      "pri": 1,
+      "added": "2026-12-03",
+      "reg": [
+        "USA"
+      ],
+      "title": "AEM Front End Architect",
+      "co": "Bounteous",
+      "loc": "USA Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "viamo",
+      "pri": 1,
+      "added": "2026-12-03",
+      "reg": [
+        "Canada"
+      ],
+      "title": "Senior Full Stack Engineer",
+      "co": "Viamo",
+      "loc": "Canada Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://weworkremotely.com/remote-jobs/viamo-senior-full-stack-engineer",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "trivium-china",
+      "pri": 1,
+      "added": "2026-12-03",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Full Stack Developer – Data Systems and Services",
+      "co": "Trivium China",
+      "loc": "REMOTE (US) Full-time Trivium China is a consultancy that specializes in monitoring Chines",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://news.ycombinator.com/item?id=50729251",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "luxury-presence",
+      "pri": 2,
+      "added": "2026-12-03",
+      "reg": [
+        "USA"
+      ],
+      "title": "Staff Product Designer, Design Systems",
+      "co": "Luxury Presence",
+      "loc": "US Only",
+      "years": "8+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-design-systems-luxury-presence-1138411",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "zoominfo-technologies-llc",
+      "pri": 2,
+      "added": "2026-12-03",
+      "reg": [
+        "Global"
+      ],
+      "title": "Web Designer: AI-Native (Mid or Senior)",
+      "co": "ZoomInfo Technologies LLC",
+      "loc": "Anywhere in the World",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior"
+    },
+    {
+      "id": "carrot",
+      "pri": 2,
+      "added": "2026-12-03",
+      "reg": [
+        "Global"
+      ],
+      "title": "Software Engineer",
+      "co": "Carrot",
+      "loc": "Anywhere in the World",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer"
+    },
+    {
+      "id": "sluicebox",
+      "pri": 2,
+      "added": "2026-12-03",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior AI Product Engineer",
+      "co": "Sluicebox",
+      "loc": "REMOTE (US) Full-time",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50722965",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "prophet-town-llc",
+      "pri": 2,
+      "added": "2026-12-03",
+      "reg": [
+        "USA"
+      ],
+      "title": "Various Software Engineering Roles",
+      "co": "Prophet Town LLC",
+      "loc": "US – Remote and Hybrid English fluency required",
+      "years": "10+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50723126",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "grafana-labs",
+      "pri": 3,
+      "added": "2026-12-03",
+      "reg": [
+        "Canada",
+        "USA"
+      ],
+      "title": "Senior Fullstack Engineer",
+      "co": "Grafana Labs",
+      "loc": "Full-time Remote (US/Canada) Join our Catalog team to work on the tools that enable our op",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://news.ycombinator.com/item?id=50726835",
       "note": "Check eligibility from India"
     }
   ]
