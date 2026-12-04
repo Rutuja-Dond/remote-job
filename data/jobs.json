@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-03",
-    "dateline": "Daily update · Thursday, 3 December 2026",
-    "signal": "0 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-04",
+    "dateline": "Daily update · Friday, 4 December 2026",
+    "signal": "8 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,22 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "foji",
-      "pri": 1,
-      "added": "2026-11-12",
-      "reg": [
-        "USA"
-      ],
-      "title": "Full Stack Engineer (TypeScript/React/Node)",
-      "co": "Foji",
-      "loc": "Atlanta (hybrid) or REMOTE (US: Utah, Central or Eastern time) Full-time",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
-      "url": "https://news.ycombinator.com/item?id=50460895",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "affirm",
       "pri": 2,
@@ -1735,6 +1719,134 @@
       "overlap": "",
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://news.ycombinator.com/item?id=50726835",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "ontrac-solutions",
+      "pri": 1,
+      "added": "2026-12-04",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Full Stack Software Engineer â Java & GCP",
+      "co": "Ontrac Solutions",
+      "loc": "US Only",
+      "years": "8+ years",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "literal-labs",
+      "pri": 1,
+      "added": "2026-12-04",
+      "reg": [
+        "Global"
+      ],
+      "title": "Full Stack, FDE, ML Eng, ML Researcher, DevOps",
+      "co": "Literal Labs",
+      "loc": "Junior - Principal REMOTE(UK / EU) Build AI that runs on the hardware people already own t",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://news.ycombinator.com/item?id=50743008",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "twilio",
+      "pri": 2,
+      "added": "2026-12-04",
+      "reg": [
+        "USA"
+      ],
+      "title": "Staff Technical Account Manager",
+      "co": "Twilio",
+      "loc": "US Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-technical-account-manager-twilio-1138463",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "kit",
+      "pri": 2,
+      "added": "2026-12-04",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Software Engineer II, Agentic Apps",
+      "co": "Kit",
+      "loc": "USA Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "docker",
+      "pri": 2,
+      "added": "2026-12-04",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Principal Forward Deployed Engineer",
+      "co": "Docker",
+      "loc": "USA Only",
+      "years": "12+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/docker-senior-principal-forward-deployed-engineer",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "juniper-square",
+      "pri": 2,
+      "added": "2026-12-04",
+      "reg": [
+        "Global"
+      ],
+      "title": "Principal Engineer - India",
+      "co": "Juniper Square",
+      "loc": "Asia Only",
+      "years": "17+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/juniper-square-principal-engineer-india",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "staysup",
+      "pri": 2,
+      "added": "2026-12-04",
+      "reg": [
+        "Global"
+      ],
+      "title": "AI Engineer / Founding Engineer",
+      "co": "StaysUp",
+      "loc": "REMOTE (2h CET overlap) Full-time/Contract We build AgentBus: a distributed runtime for ag",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50742258",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "hyertek-inc",
+      "pri": 3,
+      "added": "2026-12-04",
+      "reg": [
+        "USA"
+      ],
+      "title": "Engineering Lead – Cloud & Software (Active Secret)",
+      "co": "HYERTEK INC",
+      "loc": "USA Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret",
       "note": "Check eligibility from India"
     }
   ]
