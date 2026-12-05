@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-04",
-    "dateline": "Daily update · Friday, 4 December 2026",
-    "signal": "1 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-05",
+    "dateline": "Daily update · Saturday, 5 December 2026",
+    "signal": "25 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,37 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "affirm",
-      "pri": 2,
-      "added": "2026-11-13",
-      "reg": [
-        "Global"
-      ],
-      "title": "Analytics Engineer II, Full Stack (Revenue Analytics)",
-      "co": "Affirm",
-      "loc": "Anywhere in the World",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-analytics-engineer-ii-full-stack-revenue-analytics"
-    },
-    {
-      "id": "edgeq-technologies-private-limited",
-      "pri": 3,
-      "added": "2026-11-13",
-      "reg": [
-        "USA"
-      ],
-      "title": "Game UI Engineer",
-      "co": "EdgeQ Technologies Private Limited",
-      "loc": "USA Only",
-      "years": "7+ years",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://weworkremotely.com/remote-jobs/edgeq-technologies-private-limited-game-ui-engineer",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "awisee",
       "pri": 1,
@@ -1864,6 +1833,393 @@
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://news.ycombinator.com/item?id=50756603",
       "note": "Check eligibility from India"
+    },
+    {
+      "id": "localize",
+      "pri": 1,
+      "added": "2026-12-05",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Full Stack Product Engineer",
+      "co": "Localize",
+      "loc": "USA Only",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://weworkremotely.com/remote-jobs/localize-senior-full-stack-product-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "vultr",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Software Engineer, Developer Relations",
+      "co": "Vultr",
+      "loc": "Asia",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "healthie",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Staff Engineer, Mobile",
+      "co": "Healthie",
+      "loc": "Worldwide",
+      "years": "8+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549"
+    },
+    {
+      "id": "maximum-technologies-inc",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Infrastructure Engineer",
+      "co": "Maximum Technologies, Inc.",
+      "loc": "Toronto",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "legion",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Consultant",
+      "co": "Legion",
+      "loc": "Anywhere in the World",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/legion-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "clickhouse",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
+      "co": "ClickHouse",
+      "loc": "USA Only",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "everpure",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Designated Services Engineer (Shift: Friday - Monday, 7:00 PM - 8:00 AM Mountain Time)",
+      "co": "Everpure",
+      "loc": "Anywhere in the World",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/everpure-designated-services-engineer-shift-friday-monday-7-00-pm-8-00-am-mountain-time?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "launchdarkly",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Staff Engineer, Tech Admin",
+      "co": "LaunchDarkly",
+      "loc": "Anywhere in the World",
+      "years": "12+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-staff-engineer-tech-admin?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "affirm",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Analytics Manager, Full Stack",
+      "co": "Affirm",
+      "loc": "Anywhere in the World",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-analytics-manager-full-stack?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "snowflake",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "USA"
+      ],
+      "title": "RVP, Solution Engineering - Southwest",
+      "co": "Snowflake",
+      "loc": "USA Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/snowflake-rvp-solution-engineering-southwest?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "maven-clinic",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Client Success Manager",
+      "co": "Maven Clinic",
+      "loc": "Anywhere in the World",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-client-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "pinterest",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Principal Engineer, Big Data Platform",
+      "co": "Pinterest",
+      "loc": "Anywhere in the World",
+      "years": "12+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-principal-engineer-big-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "datadog",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Sales Engineer - AI Accounts",
+      "co": "Datadog",
+      "loc": "Anywhere in the World",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-ai-accounts?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "storyblok",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Velocity, Sales Director - USA & Europe",
+      "co": "Storyblok",
+      "loc": "Anywhere in the World",
+      "years": "8+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/storyblok-velocity-sales-director-usa-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "asana",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Implementation Manager",
+      "co": "Asana",
+      "loc": "Anywhere in the World",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/asana-senior-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "go1-australia",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Finance Systems Engineer",
+      "co": "Go1 Australia",
+      "loc": "Oceania Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/go1-australia-finance-systems-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "dremio",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Staff Software Engineer - Query Planner & Reflections",
+      "co": "Dremio",
+      "loc": "Anywhere in the World",
+      "years": "10+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "careerflow-ai",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Code Reviewer - C++/C# (LATAM)",
+      "co": "Careerflow.ai",
+      "loc": "Latin America Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "cortex",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "REMOTE (UK)",
+      "co": "CORTEX",
+      "loc": "Staff Engineer, Software Engineer, Product Engineer, Business Operations Lead £45k–£175k",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50759507",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "intrinio",
+      "pri": 2,
+      "added": "2026-12-05",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Full Stack Engineer",
+      "co": "Intrinio",
+      "loc": "Remote (US) Full-Time or Contract",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50761026",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "instacart",
+      "pri": 3,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Program Manager, Escalation Management",
+      "co": "Instacart",
+      "loc": "Anywhere in the World",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/instacart-program-manager-escalation-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "eversana",
+      "pri": 3,
+      "added": "2026-12-05",
+      "reg": [
+        "USA"
+      ],
+      "title": "Email Marketing Operations Assistant - Salesforce Marketing Cloud experience REQUIRED - No 3rd party candidates",
+      "co": "EVERSANA",
+      "loc": "USA Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/eversana-email-marketing-operations-assistant-salesforce-marketing-cloud-experience-required-no-3rd-party?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "intelligent-technical-solutions",
+      "pri": 3,
+      "added": "2026-12-05",
+      "reg": [
+        "USA"
+      ],
+      "title": "Network Administrator (Remote)",
+      "co": "Intelligent Technical Solutions",
+      "loc": "USA Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/intelligent-technical-solutions-network-administrator-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "rhondos-inc",
+      "pri": 3,
+      "added": "2026-12-05",
+      "reg": [
+        "USA"
+      ],
+      "title": "Director, Solutions Engineering",
+      "co": "RHONDOS Inc",
+      "loc": "USA Only",
+      "years": "8+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/rhondos-inc-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "a-team",
+      "pri": 3,
+      "added": "2026-12-05",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Independent Software Developer ($90-$170/hr)",
+      "co": "A.Team",
+      "loc": "Anywhere in the World",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     }
   ]
 }
