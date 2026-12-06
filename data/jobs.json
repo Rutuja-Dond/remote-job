@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-05",
-    "dateline": "Daily update · Saturday, 5 December 2026",
-    "signal": "1 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-06",
+    "dateline": "Daily update · Sunday, 6 December 2026",
+    "signal": "3 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,53 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "awisee",
-      "pri": 1,
-      "added": "2026-11-14",
-      "reg": [
-        "Global"
-      ],
-      "title": "Frontend Developer (Next.js / React)",
-      "co": "AWISEE",
-      "loc": "Armenia",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
-      "url": "https://himalayas.app/companies/awisee/jobs/frontend-developer-next-js-react?utm_source=api",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "bybit",
-      "pri": 2,
-      "added": "2026-11-14",
-      "reg": [
-        "Global"
-      ],
-      "title": "Blockchain Risk Control Lead",
-      "co": "Bybit",
-      "loc": "Anywhere in the World",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/bybit-blockchain-risk-control-lead"
-    },
-    {
-      "id": "memorang",
-      "pri": 2,
-      "added": "2026-11-14",
-      "reg": [
-        "USA"
-      ],
-      "title": "Product Engineers + Design Engineers + Technical Project Manager + Sales Engineer",
-      "co": "Memorang",
-      "loc": "Full-Time US Based Candidates Only Memorang is an \"AI stack for education\" that helps orga",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50340985",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "life360",
       "pri": 2,
@@ -2235,6 +2188,53 @@
       "overlap": "",
       "why": "React or full-stack role with AI features in the product.",
       "url": "https://weworkremotely.com/remote-jobs/miratech-software-development-engineer-in-test?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "awisee",
+      "pri": 1,
+      "added": "2026-12-06",
+      "reg": [
+        "Global"
+      ],
+      "title": "Frontend Developer (Next.js / React)",
+      "co": "AWISEE",
+      "loc": "Armenia",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://himalayas.app/companies/awisee/jobs/frontend-developer-next-js-react?utm_source=api",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "bybit",
+      "pri": 2,
+      "added": "2026-12-06",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Learning & Development Director",
+      "co": "Bybit",
+      "loc": "Anywhere in the World",
+      "years": "12+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/bybit-senior-learning-development-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+    },
+    {
+      "id": "akademeia-technologies",
+      "pri": 3,
+      "added": "2026-12-06",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Full-Stack Engineer (React, TypeScript, Supabase)",
+      "co": "Akademeia Technologies",
+      "loc": "Remote (Americas or Europe) Part-time contract, 10-15 hrs/week We build Akademeia Boardroo",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://news.ycombinator.com/item?id=50779805",
       "note": "Check eligibility from India"
     }
   ]
