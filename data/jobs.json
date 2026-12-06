@@ -2236,6 +2236,54 @@
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://news.ycombinator.com/item?id=50779805",
       "note": "Check eligibility from India"
+    },
+    {
+      "id": "intermedia",
+      "pri": 1,
+      "added": "2026-12-06",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Fullstack Software Developer",
+      "co": "Intermedia",
+      "loc": "Europe Only",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://weworkremotely.com/remote-jobs/intermedia-senior-fullstack-software-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "assignar",
+      "pri": 2,
+      "added": "2026-12-06",
+      "reg": [
+        "Global"
+      ],
+      "title": "Forward Deployed Engineer (Brisbane)",
+      "co": "Assignar",
+      "loc": "Oceania",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "portnox",
+      "pri": 3,
+      "added": "2026-12-06",
+      "reg": [
+        "USA"
+      ],
+      "title": "Onboarding Engineer",
+      "co": "Portnox",
+      "loc": "USA Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/portnox-onboarding-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
     }
   ]
 }
