@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-06",
-    "dateline": "Daily update · Sunday, 6 December 2026",
-    "signal": "3 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-07",
+    "dateline": "Daily update · Monday, 7 December 2026",
+    "signal": "5 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,22 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "life360",
-      "pri": 2,
-      "added": "2026-11-15",
-      "reg": [
-        "USA"
-      ],
-      "title": "Senior Software Engineer, Verticals (AI Native)",
-      "co": "Life360",
-      "loc": "North America Only",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "come-and-see",
       "pri": 2,
@@ -2283,6 +2267,85 @@
       "overlap": "",
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://weworkremotely.com/remote-jobs/portnox-onboarding-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "aecom",
+      "pri": 2,
+      "added": "2026-12-07",
+      "reg": [
+        "USA"
+      ],
+      "title": "Staff Software Engineer",
+      "co": "AECOM",
+      "loc": "US Only",
+      "years": "10+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "keeper-security",
+      "pri": 2,
+      "added": "2026-12-07",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Frontend Software Engineer, Web Vault",
+      "co": "Keeper Security",
+      "loc": "Anywhere in the World",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+    },
+    {
+      "id": "life360",
+      "pri": 2,
+      "added": "2026-12-07",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Software Engineer, Verticals (AI Native)",
+      "co": "Life360",
+      "loc": "North America Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "ai-sound-lab-4m-music-producers",
+      "pri": 2,
+      "added": "2026-12-07",
+      "reg": [
+        "Global"
+      ],
+      "title": "Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres)",
+      "co": "AI Sound Lab (4M music producers)",
+      "loc": "REMOTE Full-time (Contractor)",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50785111",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "people-profilers-vietnam",
+      "pri": 3,
+      "added": "2026-12-07",
+      "reg": [
+        "Japan"
+      ],
+      "title": "Senior Full Stack Engineer (Next.js/Node.js /Fully Remote)",
+      "co": "People Profilers Vietnam",
+      "loc": "Japan",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://himalayas.app/companies/people-profilers-vietnam/jobs/senior-full-stack-engineer-next-js-node-js-fully-remote?utm_source=api",
       "note": "Check eligibility from India"
     }
   ]
