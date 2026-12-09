@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-08",
-    "dateline": "Daily update · Tuesday, 8 December 2026",
-    "signal": "0 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-09",
+    "dateline": "Daily update · Wednesday, 9 December 2026",
+    "signal": "5 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,22 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "devfixr",
-      "pri": 2,
-      "added": "2026-11-17",
-      "reg": [
-        "Global",
-        "India"
-      ],
-      "title": "Fullstack Engineer (Next.js + TypeScript)",
-      "co": "DevFixr",
-      "loc": "India",
-      "years": "6+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://himalayas.app/companies/devfixr/jobs/fullstack-engineer-next-js-typescript?utm_source=api"
-    },
     {
       "id": "eventfirst",
       "pri": 1,
@@ -2441,6 +2425,85 @@
       "overlap": "",
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "brillio",
+      "pri": 1,
+      "added": "2026-12-09",
+      "reg": [
+        "USA"
+      ],
+      "title": "AI Full stack Developer - R01574587",
+      "co": "Brillio",
+      "loc": "USA Only",
+      "years": "8+ years",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://weworkremotely.com/remote-jobs/brillio-ai-full-stack-developer-r01574587?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "valsoft-corporation",
+      "pri": 2,
+      "added": "2026-12-09",
+      "reg": [
+        "Canada"
+      ],
+      "title": "Sales and Marketing Manager",
+      "co": "Valsoft Corporation",
+      "loc": "Canada Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-and-marketing-manager-valsoft-corporation-1138729",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "devfixr",
+      "pri": 2,
+      "added": "2026-12-09",
+      "reg": [
+        "Global",
+        "India"
+      ],
+      "title": "Fullstack Engineer (Next.js + TypeScript)",
+      "co": "DevFixr",
+      "loc": "India",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://himalayas.app/companies/devfixr/jobs/fullstack-engineer-next-js-typescript?utm_source=api"
+    },
+    {
+      "id": "mixpanel",
+      "pri": 2,
+      "added": "2026-12-09",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Customer Value Architect",
+      "co": "Mixpanel",
+      "loc": "Anywhere in the World",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/mixpanel-senior-customer-value-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "iodyne",
+      "pri": 3,
+      "added": "2026-12-09",
+      "reg": [
+        "USA"
+      ],
+      "title": "4 roles - Cloud, Frontend/Apps, Device Firmware, Flash Firmware (US only)",
+      "co": "iodyne",
+      "loc": "Full-time $195–250K + stock options iodyne builds rugged edge storage and data-processing ",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://news.ycombinator.com/item?id=50817850",
       "note": "Check eligibility from India"
     }
   ]
