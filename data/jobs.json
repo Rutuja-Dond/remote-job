@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-09",
-    "dateline": "Daily update · Wednesday, 9 December 2026",
-    "signal": "0 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-10",
+    "dateline": "Daily update · Thursday, 10 December 2026",
+    "signal": "6 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,147 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "eventfirst",
-      "pri": 1,
-      "added": "2026-11-18",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Full-Stack Engineer",
-      "co": "eventfirst",
-      "loc": "Berlin, Germany REMOTE (CET)",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
-      "url": "https://news.ycombinator.com/item?id=50341824",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "wagmo",
-      "pri": 2,
-      "added": "2026-11-18",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Software Engineer LATAM",
-      "co": "Wagmo",
-      "loc": "Worldwide",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-latam-wagmo-1137572"
-    },
-    {
-      "id": "stockx",
-      "pri": 2,
-      "added": "2026-11-18",
-      "reg": [
-        "Global"
-      ],
-      "title": "Director, Category Growth (General Manager)",
-      "co": "StockX",
-      "loc": "Anywhere in the World",
-      "years": "10+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/stockx-director-category-growth-general-manager"
-    },
-    {
-      "id": "curai",
-      "pri": 2,
-      "added": "2026-11-18",
-      "reg": [
-        "Global"
-      ],
-      "title": "Remote (US)",
-      "co": "Curai",
-      "loc": "Full-time https://curaihealth.com We're building AI agents to expand access to affordable,",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50342579",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "vested-inc",
-      "pri": 3,
-      "added": "2026-11-18",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Software Engineer",
-      "co": "Vested, Inc.",
-      "loc": "Anywhere in the World",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://weworkremotely.com/remote-jobs/vested-inc-senior-software-engineer-1"
-    },
-    {
-      "id": "sezzle",
-      "pri": 2,
-      "added": "2026-11-18",
-      "reg": [
-        "Africa"
-      ],
-      "title": "Senior Software Engineer (Turkey)",
-      "co": "Sezzle",
-      "loc": "EMEA Only",
-      "years": "8+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-turkey",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "g-p",
-      "pri": 2,
-      "added": "2026-11-18",
-      "reg": [
-        "Global"
-      ],
-      "title": "Software Engineer II",
-      "co": "G-P",
-      "loc": "Asia Only",
-      "years": "14+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "workmotion",
-      "pri": 2,
-      "added": "2026-11-18",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Software Engineer",
-      "co": "WorkMotion",
-      "loc": "Europe Only",
-      "years": "6+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/workmotion-senior-software-engineer",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "eco-plus-solutions-ab",
-      "pri": 3,
-      "added": "2026-11-18",
-      "reg": [
-        "Global"
-      ],
-      "title": "German-Speaking Full-Stack Developer– Healthcare / MedTech (Remote)",
-      "co": "Eco Plus Solutions AB",
-      "loc": "Europe Only",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://weworkremotely.com/remote-jobs/eco-plus-solutions-ab-german-speaking-full-stack-developer-healthcare-medtech-remote",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "lemon-io",
       "pri": 2,
@@ -2504,6 +2363,101 @@
       "overlap": "",
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://news.ycombinator.com/item?id=50817850",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "highlevel",
+      "pri": 2,
+      "added": "2026-12-10",
+      "reg": [
+        "USA"
+      ],
+      "title": "Sr. Product Counsel",
+      "co": "HighLevel",
+      "loc": "USA Only",
+      "years": "8+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/highlevel-sr-product-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "massive-rocket",
+      "pri": 2,
+      "added": "2026-12-10",
+      "reg": [
+        "Global"
+      ],
+      "title": "Lead Data Engineer",
+      "co": "Massive Rocket",
+      "loc": "UK Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/massive-rocket-lead-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "sezzle",
+      "pri": 2,
+      "added": "2026-12-10",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Database Reliability Engineer",
+      "co": "Sezzle",
+      "loc": "Anywhere in the World",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "g-p",
+      "pri": 2,
+      "added": "2026-12-10",
+      "reg": [
+        "Global"
+      ],
+      "title": "Software Engineer II",
+      "co": "G-P",
+      "loc": "Asia Only",
+      "years": "14+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "seeking-work",
+      "pri": 2,
+      "added": "2026-12-10",
+      "reg": [
+        "Global"
+      ],
+      "title": "Remote (CET / UTC+1)",
+      "co": "SEEKING WORK",
+      "loc": "Async-first Python / Data Engineer & Technical DACH Localization / AI QA Specialist (10+ y",
+      "years": "10+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50828528",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "netbird",
+      "pri": 3,
+      "added": "2026-12-10",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior/Staff Software Engineers (Backend, Networking, Frontend w/ design background), Technical Support Engineer, Techni",
+      "co": "NetBird",
+      "loc": "Berlin, Germany HYBRID or REMOTE (Europe)",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://news.ycombinator.com/item?id=50827860",
       "note": "Check eligibility from India"
     }
   ]
