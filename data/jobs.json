@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-10",
-    "dateline": "Daily update · Friday, 11 December 2026",
-    "signal": "0 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-11",
+    "dateline": "Daily update · Saturday, 12 December 2026",
+    "signal": "13 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,272 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "lemon-io",
-      "pri": 2,
-      "added": "2026-11-19",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Vue Developer",
-      "co": "Lemon.io",
-      "loc": "Worldwide",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-vue-developer-lemon-io-1137688"
-    },
-    {
-      "id": "netlify",
-      "pri": 2,
-      "added": "2026-11-19",
-      "reg": [
-        "Global"
-      ],
-      "title": "Staff Software Engineer (Interfaces)",
-      "co": "Netlify",
-      "loc": "Anywhere in the World",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/netlify-staff-software-engineer-interfaces"
-    },
-    {
-      "id": "circleci",
-      "pri": 2,
-      "added": "2026-11-19",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Software Engineer, Query",
-      "co": "CircleCI",
-      "loc": "Anywhere in the World",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query"
-    },
-    {
-      "id": "sanctuary-computer",
-      "pri": 2,
-      "added": "2026-11-19",
-      "reg": [
-        "Global"
-      ],
-      "title": "Head of Technology",
-      "co": "Sanctuary Computer",
-      "loc": "Anywhere in the World",
-      "years": "12+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1"
-    },
-    {
-      "id": "river",
-      "pri": 2,
-      "added": "2026-11-19",
-      "reg": [
-        "USA"
-      ],
-      "title": "Staff Engineers (Elixir)",
-      "co": "River",
-      "loc": "NYC or REMOTE (US, Europe, South America) Full-Time",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50340101",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "sudowrite",
-      "pri": 2,
-      "added": "2026-11-19",
-      "reg": [
-        "USA"
-      ],
-      "title": "https://sudowrite.com",
-      "co": "Sudowrite",
-      "loc": "√ REMOTE (US) √ PMF",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50342430",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "search-atlas",
-      "pri": 2,
-      "added": "2026-11-19",
-      "reg": [
-        "Global"
-      ],
-      "title": "Product Engineer (PM)",
-      "co": "Search Atlas",
-      "loc": "REMOTE (anywhere, EST hours) Full-time",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50365279"
-    },
-    {
-      "id": "albert",
-      "pri": 2,
-      "added": "2026-11-19",
-      "reg": [
-        "USA"
-      ],
-      "title": "REMOTE, ALMOST ANYWHERE",
-      "co": "ALBERT",
-      "loc": "New grads who’ve shipped AI features (max 2 years out of school) + Principal/Distinguished",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50373706",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "transilvaniahr",
-      "pri": 3,
-      "added": "2026-11-19",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior React Software Engineer (Romania, Remote)",
-      "co": "TransilvaniaHR",
-      "loc": "Romania",
-      "years": "6+ years",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://himalayas.app/companies/transilvaniahr/jobs/senior-react-software-engineer-romania-remote?utm_source=api",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "pradeepit-consulting-services-pvt-ltd",
-      "pri": 3,
-      "added": "2026-11-19",
-      "reg": [
-        "Global",
-        "India"
-      ],
-      "title": "React Developer",
-      "co": "PradeepIT Consulting Services Pvt Ltd",
-      "loc": "India",
-      "years": "6+ years",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/react-developer?utm_source=api"
-    },
-    {
-      "id": "roclub",
-      "pri": 3,
-      "added": "2026-11-19",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Frontend Developer (m/w/d) React, Next.js & TypeScript",
-      "co": "roclub",
-      "loc": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cy",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://himalayas.app/companies/roclub/jobs/senior-frontend-developer-m-w-d-react-next-js-typescript-5676818694?utm_source=api",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "appmysite",
-      "pri": 3,
-      "added": "2026-11-19",
-      "reg": [
-        "USA"
-      ],
-      "title": "Lead Front-End Developer - React.js",
-      "co": "AppMySite",
-      "loc": "United States",
-      "years": "8+ years",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://himalayas.app/companies/appmysite/jobs/lead-front-end-developer-react-js?utm_source=api",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "proxify-ab",
-      "pri": 3,
-      "added": "2026-11-19",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Fullstack Developer (React.js / Node.js)",
-      "co": "Proxify AB",
-      "loc": "Anywhere in the World",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6"
-    },
-    {
-      "id": "yooli",
-      "pri": 3,
-      "added": "2026-11-19",
-      "reg": [
-        "Global"
-      ],
-      "title": "FULL TIME: Software Engineer Position - React and Rest",
-      "co": "Yooli",
-      "loc": "Anywhere in the World",
-      "years": "7+ years",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1"
-    },
-    {
-      "id": "paramark",
-      "pri": 3,
-      "added": "2026-11-19",
-      "reg": [
-        "USA"
-      ],
-      "title": "Software Engineer (L4)",
-      "co": "Paramark",
-      "loc": "San Francisco HYBRID (3 days/wk) or REMOTE (US) Full-time",
-      "years": "8+ years",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://news.ycombinator.com/item?id=50340419",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "serpapi",
-      "pri": 3,
-      "added": "2026-11-19",
-      "reg": [
-        "Global"
-      ],
-      "title": "https://serpapi.com",
-      "co": "SerpApi",
-      "loc": "Junior to Senior Fullstack Engineer multiple positions Customer Success Engineer",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://news.ycombinator.com/item?id=50342697",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "relevant-healthcare",
-      "pri": 3,
-      "added": "2026-11-19",
-      "reg": [
-        "Canada",
-        "USA"
-      ],
-      "title": "Lead Engineer",
-      "co": "Relevant Healthcare",
-      "loc": "Remote (US/Canada only) Full-time Relevant builds a data platform that helps safety-net he",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://news.ycombinator.com/item?id=50343258",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "postscript",
       "pri": 1,
@@ -2458,6 +2192,209 @@
       "overlap": "",
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://news.ycombinator.com/item?id=50827860",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "coder-technologies-inc",
+      "pri": 2,
+      "added": "2026-12-11",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Design Engineer",
+      "co": "Coder Technologies Inc.",
+      "loc": "US Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "lemon-io",
+      "pri": 2,
+      "added": "2026-12-11",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior .NET Developer",
+      "co": "Lemon.io",
+      "loc": "Anywhere in the World",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "sanctuary-computer",
+      "pri": 2,
+      "added": "2026-12-11",
+      "reg": [
+        "Global"
+      ],
+      "title": "Head of Technology",
+      "co": "Sanctuary Computer",
+      "loc": "Anywhere in the World",
+      "years": "12+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "anthropic",
+      "pri": 2,
+      "added": "2026-12-11",
+      "reg": [
+        "Global"
+      ],
+      "title": "Data Center Electrical Engineer",
+      "co": "Anthropic",
+      "loc": "Anywhere in the World",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-electrical-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "circleci",
+      "pri": 2,
+      "added": "2026-12-11",
+      "reg": [
+        "Global"
+      ],
+      "title": "Staff Software Engineer, On-Prem",
+      "co": "CircleCI",
+      "loc": "Anywhere in the World",
+      "years": "8+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "albert",
+      "pri": 2,
+      "added": "2026-12-11",
+      "reg": [
+        "USA"
+      ],
+      "title": "REMOTE, ALMOST ANYWHERE",
+      "co": "ALBERT",
+      "loc": "New grads who’ve SHIPPED AI features (max 2 years out of school) + Principal/Distinguished",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50843259",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "pradeepit-consulting-services-pvt-ltd",
+      "pri": 3,
+      "added": "2026-12-11",
+      "reg": [
+        "Global",
+        "India"
+      ],
+      "title": "React Developer",
+      "co": "PradeepIT Consulting Services Pvt Ltd",
+      "loc": "India",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/react-developer?utm_source=api"
+    },
+    {
+      "id": "transilvaniahr",
+      "pri": 3,
+      "added": "2026-12-11",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior React Software Engineer (Romania, Remote)",
+      "co": "TransilvaniaHR",
+      "loc": "Romania",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://himalayas.app/companies/transilvaniahr/jobs/senior-react-software-engineer-romania-remote?utm_source=api",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "appmysite",
+      "pri": 3,
+      "added": "2026-12-11",
+      "reg": [
+        "USA"
+      ],
+      "title": "Lead Front-End Developer - React.js",
+      "co": "AppMySite",
+      "loc": "United States",
+      "years": "8+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://himalayas.app/companies/appmysite/jobs/lead-front-end-developer-react-js?utm_source=api",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "proxify-ab",
+      "pri": 3,
+      "added": "2026-12-11",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Fullstack Developer (React.js / Node.js)",
+      "co": "Proxify AB",
+      "loc": "Anywhere in the World",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "yooli",
+      "pri": 3,
+      "added": "2026-12-11",
+      "reg": [
+        "Global"
+      ],
+      "title": "FULL TIME: Software Engineer Position - React and Rest",
+      "co": "Yooli",
+      "loc": "Anywhere in the World",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "paramark",
+      "pri": 3,
+      "added": "2026-12-11",
+      "reg": [
+        "USA"
+      ],
+      "title": "Software Engineer (L4)",
+      "co": "Paramark",
+      "loc": "San Francisco HYBRID (3 days/wk) or REMOTE (US) Full-time",
+      "years": "8+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://news.ycombinator.com/item?id=50718847",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "relevant-healthcare",
+      "pri": 3,
+      "added": "2026-12-11",
+      "reg": [
+        "Canada",
+        "USA"
+      ],
+      "title": "Lead Engineer",
+      "co": "Relevant Healthcare",
+      "loc": "Remote (US/Canada only) Full-time Relevant builds a data platform that helps safety-net he",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://news.ycombinator.com/item?id=50732638",
       "note": "Check eligibility from India"
     }
   ]
