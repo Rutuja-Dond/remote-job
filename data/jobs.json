@@ -1,8 +1,8 @@
 {
   "meta": {
     "date": "2026-12-12",
-    "dateline": "Daily update · Saturday, 12 December 2026",
-    "signal": "5 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "dateline": "Daily update · Sunday, 13 December 2026",
+    "signal": "1 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -2427,6 +2427,22 @@
       "overlap": "",
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://weworkremotely.com/remote-jobs/virtual-service-operations-power-platform-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "climavision",
+      "pri": 3,
+      "added": "2026-12-12",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Software Engineer (Backend, C#/.NET)",
+      "co": "Climavision",
+      "loc": "US Only",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
       "note": "Check eligibility from India"
     }
   ]
