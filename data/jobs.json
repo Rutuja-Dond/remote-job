@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "dateline": "Daily update · Saturday, 12 December 2026",
-    "signal": "1 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "signal": "5 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,68 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "postscript",
-      "pri": 1,
-      "added": "2026-11-20",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Fullstack Engineer, Customer Context",
-      "co": "Postscript",
-      "loc": "Anywhere in the World",
-      "years": "6+ years",
-      "overlap": "",
-      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
-      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context"
-    },
-    {
-      "id": "treatwell",
-      "pri": 2,
-      "added": "2026-11-20",
-      "reg": [
-        "Global"
-      ],
-      "title": "SEO Full Stack Engineer",
-      "co": "Treatwell",
-      "loc": "Worldwide",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remoteOK.com/remote-jobs/remote-seo-full-stack-engineer-treatwell-1137805"
-    },
-    {
-      "id": "mozilla",
-      "pri": 2,
-      "added": "2026-11-20",
-      "reg": [
-        "Global"
-      ],
-      "title": "Staff Software Engineer, OS Integration",
-      "co": "Mozilla",
-      "loc": "Europe Only",
-      "years": "7+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/mozilla-staff-software-engineer-os-integration",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "armada",
-      "pri": 2,
-      "added": "2026-11-20",
-      "reg": [
-        "USA"
-      ],
-      "title": "Field CTO, AI Factory",
-      "co": "Armada",
-      "loc": "USA Only",
-      "years": "15+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "dropbox",
       "pri": 1,
@@ -2411,6 +2349,85 @@
       "overlap": "",
       "why": "React or full-stack role with AI features in the product.",
       "url": "https://news.ycombinator.com/item?id=50858355"
+    },
+    {
+      "id": "postscript",
+      "pri": 1,
+      "added": "2026-12-12",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Software Engineer, Full Stack (80% backend)",
+      "co": "Postscript",
+      "loc": "Anywhere in the World",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "onekey-mls",
+      "pri": 2,
+      "added": "2026-12-12",
+      "reg": [
+        "USA"
+      ],
+      "title": "Data Engineer",
+      "co": "OneKey MLS",
+      "loc": "USA Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/onekey-mls-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "mozilla",
+      "pri": 2,
+      "added": "2026-12-12",
+      "reg": [
+        "Global"
+      ],
+      "title": "Staff Software Engineer, OS Integration",
+      "co": "Mozilla",
+      "loc": "Europe Only",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/mozilla-staff-software-engineer-os-integration?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "armada",
+      "pri": 2,
+      "added": "2026-12-12",
+      "reg": [
+        "USA"
+      ],
+      "title": "Field CTO, AI Factory",
+      "co": "Armada",
+      "loc": "USA Only",
+      "years": "15+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "virtual-service-operations",
+      "pri": 3,
+      "added": "2026-12-12",
+      "reg": [
+        "USA"
+      ],
+      "title": "Power Platform Developer",
+      "co": "Virtual Service Operations",
+      "loc": "USA Only",
+      "years": "9+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/virtual-service-operations-power-platform-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
     }
   ]
 }
