@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-14",
-    "dateline": "Daily update · Tuesday, 15 December 2026",
-    "signal": "0 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-15",
+    "dateline": "Daily update · Wednesday, 16 December 2026",
+    "signal": "10 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,81 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "knock",
-      "pri": 1,
-      "added": "2026-11-23",
-      "reg": [
-        "Global"
-      ],
-      "title": "Lending Manager (Front End) - Remote",
-      "co": "Knock",
-      "loc": "Anywhere in the World",
-      "years": "10+ years",
-      "overlap": "",
-      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
-      "url": "https://weworkremotely.com/remote-jobs/knock-lending-manager-front-end-remote"
-    },
-    {
-      "id": "upstart",
-      "pri": 2,
-      "added": "2026-11-23",
-      "reg": [
-        "Global"
-      ],
-      "title": "Frontend Software Engineer, Personal Loans",
-      "co": "Upstart",
-      "loc": "Anywhere in the World",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans"
-    },
-    {
-      "id": "smartsheet",
-      "pri": 2,
-      "added": "2026-11-23",
-      "reg": [
-        "Global"
-      ],
-      "title": "Sr. Software Engineer I (Remote Eligible)",
-      "co": "Smartsheet",
-      "loc": "Anywhere in the World",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible"
-    },
-    {
-      "id": "gemini",
-      "pri": 2,
-      "added": "2026-11-23",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Software Engineer, Predictions (Mobile)",
-      "co": "Gemini",
-      "loc": "Anywhere in the World",
-      "years": "6+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/gemini-senior-software-engineer-predictions-mobile"
-    },
-    {
-      "id": "descript",
-      "pri": 2,
-      "added": "2026-11-23",
-      "reg": [
-        "Global"
-      ],
-      "title": "Software Engineer, Product",
-      "co": "Descript",
-      "loc": "Anywhere in the World",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/descript-software-engineer-product"
-    },
     {
       "id": "elation-health",
       "pri": 2,
@@ -2349,6 +2274,163 @@
       "overlap": "",
       "why": "React or full-stack role with AI features in the product.",
       "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
+    },
+    {
+      "id": "ensono",
+      "pri": 2,
+      "added": "2026-12-15",
+      "reg": [
+        "Global"
+      ],
+      "title": "AI Software Engineer",
+      "co": "Ensono",
+      "loc": "Europe",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "smartsheet",
+      "pri": 2,
+      "added": "2026-12-15",
+      "reg": [
+        "Global"
+      ],
+      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
+      "co": "Smartsheet",
+      "loc": "Anywhere in the World",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+    },
+    {
+      "id": "upstart",
+      "pri": 2,
+      "added": "2026-12-15",
+      "reg": [
+        "Global"
+      ],
+      "title": "Frontend Software Engineer, Personal Loans",
+      "co": "Upstart",
+      "loc": "Anywhere in the World",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+    },
+    {
+      "id": "adobe",
+      "pri": 2,
+      "added": "2026-12-15",
+      "reg": [
+        "Global"
+      ],
+      "title": "Renewal Sales Specialist",
+      "co": "Adobe",
+      "loc": "Asia Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/adobe-renewal-sales-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "cdw",
+      "pri": 2,
+      "added": "2026-12-15",
+      "reg": [
+        "USA"
+      ],
+      "title": "Sales Analytics Lead",
+      "co": "CDW",
+      "loc": "USA Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/cdw-sales-analytics-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "nvidia",
+      "pri": 2,
+      "added": "2026-12-15",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Software Architect - Data Center Systems",
+      "co": "NVIDIA",
+      "loc": "USA Only",
+      "years": "10+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-architect-data-center-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "descript",
+      "pri": 2,
+      "added": "2026-12-15",
+      "reg": [
+        "Global"
+      ],
+      "title": "Software Engineer, Product",
+      "co": "Descript",
+      "loc": "Anywhere in the World",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/descript-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "think-ahead",
+      "pri": 3,
+      "added": "2026-12-15",
+      "reg": [
+        "USA"
+      ],
+      "title": "Sales Enablement Manager",
+      "co": "Think Ahead",
+      "loc": "US Only",
+      "years": "10+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-enablement-manager-think-ahead-1138948",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "omnistrate",
+      "pri": 3,
+      "added": "2026-12-15",
+      "reg": [
+        "Global",
+        "India"
+      ],
+      "title": "Front End Engineer",
+      "co": "Omnistrate",
+      "loc": "India",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://himalayas.app/companies/omnistrate/jobs/front-end-engineer?utm_source=api"
+    },
+    {
+      "id": "instasupply",
+      "pri": 3,
+      "added": "2026-12-15",
+      "reg": [
+        "Global",
+        "India"
+      ],
+      "title": "Senior Full-Stack Engineer (Backend-Focused)",
+      "co": "InstaSupply",
+      "loc": "REMOTE (India) Full-time",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://news.ycombinator.com/item?id=50899659"
     }
   ]
 }
