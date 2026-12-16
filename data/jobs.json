@@ -2,7 +2,7 @@
   "meta": {
     "date": "2026-12-16",
     "dateline": "Daily update · Wednesday, 16 December 2026",
-    "signal": "1 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "signal": "3 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -2431,6 +2431,53 @@
       "overlap": "",
       "why": "React or full-stack role with AI features in the product.",
       "url": "https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+    },
+    {
+      "id": "elevenlabs",
+      "pri": 2,
+      "added": "2026-12-16",
+      "reg": [
+        "Global"
+      ],
+      "title": "Safety Engineer (Backend Leaning)",
+      "co": "ElevenLabs",
+      "loc": "UK Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "salesjack",
+      "pri": 2,
+      "added": "2026-12-16",
+      "reg": [
+        "Global"
+      ],
+      "title": "Software Engineer, Senior Software Engineer, Staff Software Engineer",
+      "co": "SalesJack",
+      "loc": "Toronto, ON HYBRID (3 days/week in office)",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50914156",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "ojin",
+      "pri": 2,
+      "added": "2026-12-16",
+      "reg": [
+        "Global"
+      ],
+      "title": "Staff Platform Engineer",
+      "co": "Ojin",
+      "loc": "HYBRID (Berlin) or REMOTE (CET ±2h) Full-time Hi HN! I'm Seema, Tech Recruiter at Ojin. We",
+      "years": "10+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50919474"
     }
   ]
 }
