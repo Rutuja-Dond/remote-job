@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-17",
-    "dateline": "Daily update · Thursday, 17 December 2026",
-    "signal": "0 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-18",
+    "dateline": "Daily update · Friday, 18 December 2026",
+    "signal": "5 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,131 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "jobgether",
-      "pri": 2,
-      "added": "2026-11-26",
-      "reg": [
-        "USA"
-      ],
-      "title": "Knowledge Engineer",
-      "co": "Jobgether",
-      "loc": "US Only",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remoteOK.com/remote-jobs/remote-knowledge-engineer-jobgether-1138105",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "humanit-digital-consulting",
-      "pri": 2,
-      "added": "2026-11-26",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior/Staff Frontend Engineer (Next.js/JavaScript) - Portugal Full Remote",
-      "co": "HumanIT Digital Consulting",
-      "loc": "Portugal",
-      "years": "9+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://himalayas.app/companies/humanit-digital-consulting/jobs/senior-staff-frontend-engineer-next-js-javascript-portugal-full-remote?utm_source=api",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "metamask",
-      "pri": 2,
-      "added": "2026-11-26",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Software Engineer: Assets",
-      "co": "MetaMask",
-      "loc": "Anywhere in the World",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/metamask-senior-software-engineer-assets"
-    },
-    {
-      "id": "coinbase",
-      "pri": 2,
-      "added": "2026-11-26",
-      "reg": [
-        "Global"
-      ],
-      "title": "Engineering Manager, FinHub - Financial Intelligence (Platform)",
-      "co": "Coinbase",
-      "loc": "Anywhere in the World",
-      "years": "7+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-engineering-manager-finhub-financial-intelligence-platform"
-    },
-    {
-      "id": "sumo-logic",
-      "pri": 2,
-      "added": "2026-11-26",
-      "reg": [
-        "USA"
-      ],
-      "title": "Principal Software Engineer",
-      "co": "Sumo Logic",
-      "loc": "USA Only",
-      "years": "15+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/sumo-logic-principal-software-engineer",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "splash-tech",
-      "pri": 2,
-      "added": "2026-11-26",
-      "reg": [
-        "Global"
-      ],
-      "title": "DevOps Mid/Senior / Frontend",
-      "co": "Splash Tech",
-      "loc": "Remote (LATAM and EU) Full Time",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50348022",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "tether",
-      "pri": 3,
-      "added": "2026-11-26",
-      "reg": [
-        "Global"
-      ],
-      "title": "Product Engineering Lead, Keet",
-      "co": "Tether",
-      "loc": "REMOTE (Worldwide) We're looking for a Product Engineering Lead to help build and scale Ke",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://news.ycombinator.com/item?id=50355834"
-    },
-    {
-      "id": "bubblehouse",
-      "pri": 3,
-      "added": "2026-11-26",
-      "reg": [
-        "Global"
-      ],
-      "title": "Fully REMOTE",
-      "co": "Bubblehouse",
-      "loc": "Full-Time $200–250k",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://news.ycombinator.com/item?id=50363483",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "raya",
       "pri": 2,
@@ -2351,6 +2226,85 @@
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://news.ycombinator.com/item?id=50735998",
       "note": "Check eligibility from India"
+    },
+    {
+      "id": "netomi",
+      "pri": 1,
+      "added": "2026-12-18",
+      "reg": [
+        "Canada"
+      ],
+      "title": "SDE II Frontend (Contract)",
+      "co": "Netomi",
+      "loc": "Canada Only",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "finstrat-management",
+      "pri": 1,
+      "added": "2026-12-18",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Frontend Engineer (React",
+      "co": "FinStrat Management",
+      "loc": "Latin America",
+      "years": "8+ years",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "hopper",
+      "pri": 2,
+      "added": "2026-12-18",
+      "reg": [
+        "Global"
+      ],
+      "title": "Staff Machine Learning Engineer, Pricing and Customization",
+      "co": "Hopper",
+      "loc": "Europe Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/hopper-staff-machine-learning-engineer-pricing-and-customization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "sumo-logic",
+      "pri": 2,
+      "added": "2026-12-18",
+      "reg": [
+        "USA"
+      ],
+      "title": "Principal Software Engineer",
+      "co": "Sumo Logic",
+      "loc": "USA Only",
+      "years": "15+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/sumo-logic-principal-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "coinbase",
+      "pri": 2,
+      "added": "2026-12-18",
+      "reg": [
+        "Global"
+      ],
+      "title": "Compliance Investigations Associate",
+      "co": "Coinbase",
+      "loc": "Anywhere in the World",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-compliance-investigations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     }
   ]
 }
