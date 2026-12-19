@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-18",
-    "dateline": "Daily update · Friday, 18 December 2026",
-    "signal": "0 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-19",
+    "dateline": "Daily update · Saturday, 19 December 2026",
+    "signal": "6 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,86 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "raya",
-      "pri": 2,
-      "added": "2026-11-27",
-      "reg": [
-        "USA"
-      ],
-      "title": "Senior iOS Engineer, Foundations",
-      "co": "Raya",
-      "loc": "US Only",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-ios-engineer-foundations-raya-1138180",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "aduna",
-      "pri": 3,
-      "added": "2026-11-27",
-      "reg": [
-        "USA"
-      ],
-      "title": "Developer Advocate - Network APIs",
-      "co": "aduna",
-      "loc": "US Only",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "lastpass",
-      "pri": 2,
-      "added": "2026-11-27",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Frontend Engineer",
-      "co": "LastPass",
-      "loc": "Europe",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-lastpass-1138187",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "trm-labs",
-      "pri": 2,
-      "added": "2026-11-27",
-      "reg": [
-        "Global"
-      ],
-      "title": "Account Director, Public Sector (DACH)",
-      "co": "TRM Labs",
-      "loc": "Europe Only",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/trm-labs-account-director-public-sector-dach",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "3y-health",
-      "pri": 2,
-      "added": "2026-11-27",
-      "reg": [
-        "Global"
-      ],
-      "title": "AI Product Engineer",
-      "co": "3Y Health",
-      "loc": "Latin America Only",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/3y-health-ai-product-engineer",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "secure-privacy",
       "pri": 1,
@@ -2305,6 +2225,100 @@
       "overlap": "",
       "why": "React or full-stack role with AI features in the product.",
       "url": "https://weworkremotely.com/remote-jobs/coinbase-compliance-investigations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "nectar",
+      "pri": 2,
+      "added": "2026-12-19",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Engineering Manager",
+      "co": "Nectar",
+      "loc": "Palo Alto",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "wansom-ai",
+      "pri": 2,
+      "added": "2026-12-19",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Full-Stack Engineer (Next.js / TypeScript)",
+      "co": "Wansom AI",
+      "loc": "Worldwide",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript?utm_source=api"
+    },
+    {
+      "id": "trm-labs",
+      "pri": 2,
+      "added": "2026-12-19",
+      "reg": [
+        "Global"
+      ],
+      "title": "Account Director, Public Sector (DACH)",
+      "co": "TRM Labs",
+      "loc": "Europe Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-account-director-public-sector-dach?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "3y-health",
+      "pri": 2,
+      "added": "2026-12-19",
+      "reg": [
+        "Global"
+      ],
+      "title": "AI Product Engineer",
+      "co": "3Y Health",
+      "loc": "Latin America Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/3y-health-ai-product-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "update-dec-18-applications-for-the-lead-",
+      "pri": 2,
+      "added": "2026-12-19",
+      "reg": [
+        "Global"
+      ],
+      "title": "Head of Engineering, Head of Applied AI, Lead Full Stack Engineer",
+      "co": "UPDATE (Dec 18): Applications for the Lead Full Stack Engine",
+      "loc": "REMOTE (global; London hub preferred) Full-time GDI is incubating a new initiative, launch",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50858355"
+    },
+    {
+      "id": "sgs",
+      "pri": 3,
+      "added": "2026-12-19",
+      "reg": [
+        "USA"
+      ],
+      "title": "Global Key Account Manager - Textiles",
+      "co": "SGS",
+      "loc": "USA Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/sgs-global-key-account-manager-textiles?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
     }
   ]
 }
