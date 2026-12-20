@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-19",
-    "dateline": "Daily update · Saturday, 19 December 2026",
-    "signal": "0 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-20",
+    "dateline": "Daily update · Sunday, 20 December 2026",
+    "signal": "5 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,69 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "secure-privacy",
-      "pri": 1,
-      "added": "2026-11-28",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Full-Stack Web Developer (.NET/C#/MongoDB/Angular/Redux) – AI-First, with GDPR Experience",
-      "co": "Secure Privacy",
-      "loc": "Anywhere in the World",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
-      "url": "https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience"
-    },
-    {
-      "id": "sardine",
-      "pri": 2,
-      "added": "2026-11-28",
-      "reg": [
-        "Global"
-      ],
-      "title": "Software Engineer - Backend",
-      "co": "Sardine",
-      "loc": "Asia",
-      "years": "7+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "loopio-inc",
-      "pri": 2,
-      "added": "2026-11-28",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Software Developer",
-      "co": "Loopio Inc.",
-      "loc": "Toronto",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "tilt",
-      "pri": 2,
-      "added": "2026-11-28",
-      "reg": [
-        "USA"
-      ],
-      "title": "Senior iOS Engineer",
-      "co": "Tilt",
-      "loc": "USA Only",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "truelogic-software",
       "pri": 1,
@@ -2318,6 +2255,86 @@
       "overlap": "",
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://weworkremotely.com/remote-jobs/sgs-global-key-account-manager-textiles?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "motorola-solutions",
+      "pri": 1,
+      "added": "2026-12-20",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "co": "Motorola Solutions",
+      "loc": "Latin America",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "crowdstrike",
+      "pri": 2,
+      "added": "2026-12-20",
+      "reg": [
+        "USA"
+      ],
+      "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+      "co": "CrowdStrike",
+      "loc": "US Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "tether-operations-limited",
+      "pri": 2,
+      "added": "2026-12-20",
+      "reg": [
+        "Global"
+      ],
+      "title": "Developer Relations Manager - WDK",
+      "co": "Tether Operations Limited",
+      "loc": "UK Only",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "classdojo",
+      "pri": 2,
+      "added": "2026-12-20",
+      "reg": [
+        "USA"
+      ],
+      "title": "Head of Analytics Engineering",
+      "co": "ClassDojo",
+      "loc": "USA Only",
+      "years": "10+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/classdojo-head-of-analytics-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "tilt",
+      "pri": 2,
+      "added": "2026-12-20",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Credit Manager, US Card",
+      "co": "Tilt",
+      "loc": "USA Only",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/tilt-senior-credit-manager-us-card?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "note": "Check eligibility from India"
     }
   ]
