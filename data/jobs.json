@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-22",
-    "dateline": "Daily update · Tuesday, 22 December 2026",
-    "signal": "0 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-23",
+    "dateline": "Daily update · Wednesday, 23 December 2026",
+    "signal": "12 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,132 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "tines",
-      "pri": 2,
-      "added": "2026-12-01",
-      "reg": [
-        "Global"
-      ],
-      "title": "Engineering Manager - Government Cloud",
-      "co": "Tines",
-      "loc": "Anywhere in the World",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/tines-engineering-manager-government-cloud"
-    },
-    {
-      "id": "brokurz",
-      "pri": 2,
-      "added": "2026-12-01",
-      "reg": [
-        "USA"
-      ],
-      "title": "Founding Engineer",
-      "co": "Brokurz",
-      "loc": "Port Orange, FL Florida preferred, open to US remote",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50717528",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "interviewsparrow",
-      "pri": 2,
-      "added": "2026-12-01",
-      "reg": [
-        "Global",
-        "India"
-      ],
-      "title": "Staff Software Engineer (MERN + LangChain)",
-      "co": "InterviewSparrow",
-      "loc": "REMOTE (India) Full-time",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50719210"
-    },
-    {
-      "id": "mercury",
-      "pri": 3,
-      "added": "2026-12-01",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Data Scientist - Growth",
-      "co": "Mercury",
-      "loc": "Anywhere in the World",
-      "years": "6+ years",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-growth"
-    },
-    {
-      "id": "bit-complete",
-      "pri": 3,
-      "added": "2026-12-01",
-      "reg": [
-        "Canada"
-      ],
-      "title": "Engineering Manager, Senior Backend, Senior Full Stack, Senior Frontend, Intermediate Frontend",
-      "co": "Bit Complete",
-      "loc": "REMOTE (Canada) and REMOTE (Brazil) Full-time",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://news.ycombinator.com/item?id=50717033",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "the-smyth-group",
-      "pri": 3,
-      "added": "2026-12-01",
-      "reg": [
-        "USA"
-      ],
-      "title": "Senior Fullstack Software Engineer (React / Node.js)",
-      "co": "The Smyth Group",
-      "loc": "REMOTE (US only) Full-time W-2",
-      "years": "8+ years",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://news.ycombinator.com/item?id=50718246",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "veeva-systems",
-      "pri": 2,
-      "added": "2026-12-01",
-      "reg": [
-        "USA"
-      ],
-      "title": "Software Engineer in Test",
-      "co": "Veeva Systems",
-      "loc": "US Only",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "warner-music-group",
-      "pri": 2,
-      "added": "2026-12-01",
-      "reg": [
-        "Canada"
-      ],
-      "title": "Senior Software Engineer, Financial Operations Engineering",
-      "co": "Warner Music Group",
-      "loc": "Canada Only",
-      "years": "6+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/warner-music-group-senior-software-engineer-financial-operations-engineering",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "bounteous",
       "pri": 1,
@@ -2304,6 +2178,195 @@
       "overlap": "",
       "why": "React or full-stack role with AI features in the product.",
       "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "lyzr-inc",
+      "pri": 2,
+      "added": "2026-12-23",
+      "reg": [
+        "Global"
+      ],
+      "title": "Business Finance Manager",
+      "co": "Lyzr Inc.",
+      "loc": "Bengaluru",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "alltrails",
+      "pri": 2,
+      "added": "2026-12-23",
+      "reg": [
+        "USA"
+      ],
+      "title": "Quality Engineer II",
+      "co": "AllTrails",
+      "loc": "US Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "airalo",
+      "pri": 2,
+      "added": "2026-12-23",
+      "reg": [
+        "Global"
+      ],
+      "title": "Frontend Engineer",
+      "co": "Airalo",
+      "loc": "UK Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "tines",
+      "pri": 2,
+      "added": "2026-12-23",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior GRC Analyst",
+      "co": "Tines",
+      "loc": "Anywhere in the World",
+      "years": "12+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "mercury",
+      "pri": 2,
+      "added": "2026-12-23",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Software Engineer - AI Experiences",
+      "co": "Mercury",
+      "loc": "Anywhere in the World",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "warner-music-group",
+      "pri": 2,
+      "added": "2026-12-23",
+      "reg": [
+        "Canada"
+      ],
+      "title": "Senior Software Engineer, Financial Operations Engineering",
+      "co": "Warner Music Group",
+      "loc": "Canada Only",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/warner-music-group-senior-software-engineer-financial-operations-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "interviewsparrow",
+      "pri": 2,
+      "added": "2026-12-23",
+      "reg": [
+        "Global",
+        "India"
+      ],
+      "title": "Staff Software Engineer (MERN + LangChain)",
+      "co": "InterviewSparrow",
+      "loc": "REMOTE (India) Full-time",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50719210"
+    },
+    {
+      "id": "update-applications-for-the-lead-full-st",
+      "pri": 2,
+      "added": "2026-12-23",
+      "reg": [
+        "Global"
+      ],
+      "title": "Head of Engineering, Head of Applied AI, Lead Full Stack Engineer",
+      "co": "UPDATE: Applications for the Lead Full Stack Engineer role a",
+      "loc": "REMOTE (global; London hub preferred) Full-time GDI is incubating a new initiative, launch",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50858355"
+    },
+    {
+      "id": "pavebank",
+      "pri": 3,
+      "added": "2026-12-23",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Frontend Engineer",
+      "co": "Pavebank",
+      "loc": "Malaysia",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://himalayas.app/companies/pavebank/jobs/senior-frontend-engineer?utm_source=api",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "veeva-systems",
+      "pri": 3,
+      "added": "2026-12-23",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Technical Consultant - Front-end Development",
+      "co": "Veeva Systems",
+      "loc": "USA Only",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/veeva-systems-senior-technical-consultant-front-end-development?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "bit-complete",
+      "pri": 3,
+      "added": "2026-12-23",
+      "reg": [
+        "Canada"
+      ],
+      "title": "Engineering Manager, Senior Backend, Senior Full Stack, Senior Frontend, Intermediate Frontend",
+      "co": "Bit Complete",
+      "loc": "REMOTE (Canada) and REMOTE (Brazil) Full-time",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://news.ycombinator.com/item?id=50717033",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "the-smyth-group",
+      "pri": 3,
+      "added": "2026-12-23",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Fullstack Software Engineer (React / Node.js)",
+      "co": "The Smyth Group",
+      "loc": "REMOTE (US only) Full-time W-2",
+      "years": "8+ years",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://news.ycombinator.com/item?id=50718246",
+      "note": "Check eligibility from India"
     }
   ]
 }
