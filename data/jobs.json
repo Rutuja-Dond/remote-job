@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-27",
-    "dateline": "Daily update · Sunday, 27 December 2026",
-    "signal": "0 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-28",
+    "dateline": "Daily update · Monday, 28 December 2026",
+    "signal": "4 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,101 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "awisee",
-      "pri": 1,
-      "added": "2026-12-06",
-      "reg": [
-        "Global"
-      ],
-      "title": "Frontend Developer (Next.js / React)",
-      "co": "AWISEE",
-      "loc": "Armenia",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
-      "url": "https://himalayas.app/companies/awisee/jobs/frontend-developer-next-js-react?utm_source=api",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "bybit",
-      "pri": 2,
-      "added": "2026-12-06",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Learning & Development Director",
-      "co": "Bybit",
-      "loc": "Anywhere in the World",
-      "years": "12+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/bybit-senior-learning-development-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
-    },
-    {
-      "id": "akademeia-technologies",
-      "pri": 3,
-      "added": "2026-12-06",
-      "reg": [
-        "USA"
-      ],
-      "title": "Senior Full-Stack Engineer (React, TypeScript, Supabase)",
-      "co": "Akademeia Technologies",
-      "loc": "Remote (Americas or Europe) Part-time contract, 10-15 hrs/week We build Akademeia Boardroo",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://news.ycombinator.com/item?id=50779805",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "intermedia",
-      "pri": 1,
-      "added": "2026-12-06",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Fullstack Software Developer",
-      "co": "Intermedia",
-      "loc": "Europe Only",
-      "years": "7+ years",
-      "overlap": "",
-      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
-      "url": "https://weworkremotely.com/remote-jobs/intermedia-senior-fullstack-software-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "assignar",
-      "pri": 2,
-      "added": "2026-12-06",
-      "reg": [
-        "Global"
-      ],
-      "title": "Forward Deployed Engineer (Brisbane)",
-      "co": "Assignar",
-      "loc": "Oceania",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "portnox",
-      "pri": 3,
-      "added": "2026-12-06",
-      "reg": [
-        "USA"
-      ],
-      "title": "Onboarding Engineer",
-      "co": "Portnox",
-      "loc": "USA Only",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://weworkremotely.com/remote-jobs/portnox-onboarding-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "aecom",
       "pri": 2,
@@ -2101,6 +2006,69 @@
       "overlap": "",
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "awisee",
+      "pri": 1,
+      "added": "2026-12-28",
+      "reg": [
+        "Global"
+      ],
+      "title": "Frontend Developer (Next.js / React)",
+      "co": "AWISEE",
+      "loc": "Armenia",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "Frontend role with agentic AI work (agents, LLMs, MCP or RAG) in the description.",
+      "url": "https://himalayas.app/companies/awisee/jobs/frontend-developer-next-js-react?utm_source=api",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "bybit",
+      "pri": 2,
+      "added": "2026-12-28",
+      "reg": [
+        "Global"
+      ],
+      "title": "Principal Security Operation Engineer",
+      "co": "Bybit",
+      "loc": "Anywhere in the World",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/bybit-principal-security-operation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+    },
+    {
+      "id": "portnox",
+      "pri": 3,
+      "added": "2026-12-28",
+      "reg": [
+        "USA"
+      ],
+      "title": "Onboarding Engineer",
+      "co": "Portnox",
+      "loc": "USA Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://weworkremotely.com/remote-jobs/portnox-onboarding-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "akademeia-technologies",
+      "pri": 3,
+      "added": "2026-12-28",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Full-Stack Engineer (React, TypeScript, Supabase)",
+      "co": "Akademeia Technologies",
+      "loc": "Remote (Americas or Europe) Part-time contract, 10-15 hrs/week We build Akademeia Boardroo",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://news.ycombinator.com/item?id=50779805",
+      "note": "Check eligibility from India"
     }
   ]
 }
