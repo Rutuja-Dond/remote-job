@@ -2,7 +2,7 @@
   "meta": {
     "date": "2026-12-29",
     "dateline": "Daily update · Tuesday, 29 December 2026",
-    "signal": "2 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "signal": "1 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -2021,6 +2021,22 @@
       "overlap": "",
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://himalayas.app/companies/people-profilers-vietnam/jobs/senior-full-stack-engineer-next-js-node-js-fully-remote?utm_source=api",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "pdi-technologies",
+      "pri": 2,
+      "added": "2026-12-29",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+      "co": "PDI Technologies",
+      "loc": "US Only",
+      "years": "15+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
       "note": "Check eligibility from India"
     }
   ]
