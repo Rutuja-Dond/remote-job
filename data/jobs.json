@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-29",
-    "dateline": "Daily update · Tuesday, 29 December 2026",
-    "signal": "1 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2026-12-30",
+    "dateline": "Daily update · Wednesday, 30 December 2026",
+    "signal": "5 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,117 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "open",
-      "pri": 2,
-      "added": "2026-12-08",
-      "reg": [
-        "USA"
-      ],
-      "title": "Enterprise Account Manager - Remote US - San Francisco Bay/New York Area",
-      "co": "&Open",
-      "loc": "USA Only",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/open-enterprise-account-manager-remote-us-san-francisco-bay-new-york-area?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "ecp",
-      "pri": 2,
-      "added": "2026-12-08",
-      "reg": [
-        "USA"
-      ],
-      "title": "Lead Software Engineer, Clinical",
-      "co": "ECP",
-      "loc": "USA Only",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "stripe",
-      "pri": 2,
-      "added": "2026-12-08",
-      "reg": [
-        "Global"
-      ],
-      "title": "GTM Program Manager, Pricing & Product Changes",
-      "co": "Stripe",
-      "loc": "Anywhere in the World",
-      "years": "7+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-gtm-program-manager-pricing-product-changes?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-    },
-    {
-      "id": "dispel",
-      "pri": 2,
-      "added": "2026-12-08",
-      "reg": [
-        "USA"
-      ],
-      "title": "Senior Engineering Manager",
-      "co": "Dispel",
-      "loc": "USA Only",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/dispel-senior-engineering-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "memorang",
-      "pri": 2,
-      "added": "2026-12-08",
-      "reg": [
-        "USA"
-      ],
-      "title": "Staff Engineer + Design Engineer + Sales Engineer / FDE / Solutions Architect",
-      "co": "Memorang",
-      "loc": "Full-Time Los Angeles Only Memorang is an “AI stack for education” that helps organization",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50799046",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "serendy",
-      "pri": 2,
-      "added": "2026-12-08",
-      "reg": [
-        "USA"
-      ],
-      "title": "Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feed",
-      "co": "Serendy",
-      "loc": "REMOTE Part-time freelance from Jan 2027, more permanent from July 2027 with stock options",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50807781",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "bhg-financial",
-      "pri": 3,
-      "added": "2026-12-08",
-      "reg": [
-        "Global"
-      ],
-      "title": "Software Engineer",
-      "co": "BHG Financial",
-      "loc": "Remote, Florida",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "brillio",
       "pri": 1,
@@ -2037,6 +1926,85 @@
       "overlap": "",
       "why": "React or full-stack role with AI features in the product.",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "ecp",
+      "pri": 2,
+      "added": "2026-12-30",
+      "reg": [
+        "USA"
+      ],
+      "title": "Lead Software Engineer, Clinical",
+      "co": "ECP",
+      "loc": "USA Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "stripe",
+      "pri": 2,
+      "added": "2026-12-30",
+      "reg": [
+        "Global"
+      ],
+      "title": "GTM Program Manager, Pricing & Product Changes",
+      "co": "Stripe",
+      "loc": "Anywhere in the World",
+      "years": "7+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-gtm-program-manager-pricing-product-changes?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "dispel",
+      "pri": 2,
+      "added": "2026-12-30",
+      "reg": [
+        "USA"
+      ],
+      "title": "Senior Engineering Manager",
+      "co": "Dispel",
+      "loc": "USA Only",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/dispel-senior-engineering-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "memorang",
+      "pri": 2,
+      "added": "2026-12-30",
+      "reg": [
+        "USA"
+      ],
+      "title": "Staff Engineer + Design Engineer + Sales Engineer / FDE / Solutions Architect",
+      "co": "Memorang",
+      "loc": "Full-Time Los Angeles Only Memorang is an “AI stack for education” that helps organization",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50799046",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "serendy",
+      "pri": 2,
+      "added": "2026-12-30",
+      "reg": [
+        "USA"
+      ],
+      "title": "Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feed",
+      "co": "Serendy",
+      "loc": "REMOTE Part-time freelance from Jan 2027, more permanent from July 2027 with stock options",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50807781",
       "note": "Check eligibility from India"
     }
   ]
