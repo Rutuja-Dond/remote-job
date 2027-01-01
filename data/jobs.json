@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-31",
-    "dateline": "Daily update · Thursday, 31 December 2026",
-    "signal": "0 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
+    "date": "2027-01-01",
+    "dateline": "Daily update · Friday, 1 January 2027",
+    "signal": "4 new role(s) found in today's automated scan of public job feeds. Hiring announcements are not tracked automatically; check company careers pages.",
     "regions": {
       "India": "AssetIntel and Raochra are the closest direct matches. The 65+ India agentic listings are almost all Python/LLM roles, not UI.",
       "Japan (English)": "Money Forward (Tokyo) and Metanomaly list no Japanese requirement and are partially remote. HENNGE offers visa sponsorship. Confirm seniority and sponsorship on each page.",
@@ -14,101 +14,6 @@
     "boards": "Scanned automatically: Remotive, RemoteOK, Himalayas, We Work Remotely, Hacker News Who is Hiring. LinkedIn, Naukri, Indeed and Glassdoor need a login and are not scanned. Confirm date and eligibility on each apply link."
   },
   "jobs": [
-    {
-      "id": "highlevel",
-      "pri": 2,
-      "added": "2026-12-10",
-      "reg": [
-        "USA"
-      ],
-      "title": "Sr. Product Counsel",
-      "co": "HighLevel",
-      "loc": "USA Only",
-      "years": "8+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/highlevel-sr-product-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "massive-rocket",
-      "pri": 2,
-      "added": "2026-12-10",
-      "reg": [
-        "Global"
-      ],
-      "title": "Lead Data Engineer",
-      "co": "Massive Rocket",
-      "loc": "UK Only",
-      "years": "5+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/massive-rocket-lead-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "sezzle",
-      "pri": 2,
-      "added": "2026-12-10",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior Database Reliability Engineer",
-      "co": "Sezzle",
-      "loc": "Anywhere in the World",
-      "years": "6+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-    },
-    {
-      "id": "g-p",
-      "pri": 2,
-      "added": "2026-12-10",
-      "reg": [
-        "Global"
-      ],
-      "title": "Software Engineer II",
-      "co": "G-P",
-      "loc": "Asia Only",
-      "years": "14+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "seeking-work",
-      "pri": 2,
-      "added": "2026-12-10",
-      "reg": [
-        "Global"
-      ],
-      "title": "Remote (CET / UTC+1)",
-      "co": "SEEKING WORK",
-      "loc": "Async-first Python / Data Engineer & Technical DACH Localization / AI QA Specialist (10+ y",
-      "years": "10+ years",
-      "overlap": "",
-      "why": "React or full-stack role with AI features in the product.",
-      "url": "https://news.ycombinator.com/item?id=50828528",
-      "note": "Check eligibility from India"
-    },
-    {
-      "id": "netbird",
-      "pri": 3,
-      "added": "2026-12-10",
-      "reg": [
-        "Global"
-      ],
-      "title": "Senior/Staff Software Engineers (Backend, Networking, Frontend w/ design background), Technical Support Engineer, Techni",
-      "co": "NetBird",
-      "loc": "Berlin, Germany HYBRID or REMOTE (Europe)",
-      "years": "Senior, years not stated",
-      "overlap": "",
-      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
-      "url": "https://news.ycombinator.com/item?id=50827860",
-      "note": "Check eligibility from India"
-    },
     {
       "id": "coder-technologies-inc",
       "pri": 2,
@@ -1988,6 +1893,69 @@
       "overlap": "",
       "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
       "url": "https://news.ycombinator.com/item?id=50817850",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "massive-rocket",
+      "pri": 2,
+      "added": "2027-01-01",
+      "reg": [
+        "Global"
+      ],
+      "title": "Lead Data Engineer",
+      "co": "Massive Rocket",
+      "loc": "UK Only",
+      "years": "5+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/massive-rocket-lead-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "sezzle",
+      "pri": 2,
+      "added": "2027-01-01",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior Database Reliability Engineer",
+      "co": "Sezzle",
+      "loc": "Anywhere in the World",
+      "years": "6+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "seeking-work",
+      "pri": 2,
+      "added": "2027-01-01",
+      "reg": [
+        "Global"
+      ],
+      "title": "Remote (CET / UTC+1)",
+      "co": "SEEKING WORK",
+      "loc": "Async-first Python / Data Engineer & Technical DACH Localization / AI QA Specialist (10+ y",
+      "years": "10+ years",
+      "overlap": "",
+      "why": "React or full-stack role with AI features in the product.",
+      "url": "https://news.ycombinator.com/item?id=50828528",
+      "note": "Check eligibility from India"
+    },
+    {
+      "id": "netbird",
+      "pri": 3,
+      "added": "2027-01-01",
+      "reg": [
+        "Global"
+      ],
+      "title": "Senior/Staff Software Engineers (Backend, Networking, Frontend w/ design background), Technical Support Engineer, Techni",
+      "co": "NetBird",
+      "loc": "Berlin, Germany HYBRID or REMOTE (Europe)",
+      "years": "Senior, years not stated",
+      "overlap": "",
+      "why": "Senior frontend or full-stack role. No AI focus found in the listing.",
+      "url": "https://news.ycombinator.com/item?id=50827860",
       "note": "Check eligibility from India"
     }
   ]
